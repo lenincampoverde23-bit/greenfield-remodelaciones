@@ -155,6 +155,7 @@ a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(-
 .foto .marcador code{background:var(--blanco);border-radius:6px;padding:2px 8px;font-size:.8rem;color:var(--verde-osc)}
 .foto.vacia .marcador{display:flex}
 .foto--portada{aspect-ratio:1/1}
+@media (max-width:899px){.portada{padding-top:16px}.portada .foto--portada{order:-1;aspect-ratio:4/5}}
 .foto--portada img{object-position:50% 62%}
 .foto--alta{aspect-ratio:4/5}
 .video-proceso{width:100vw;margin:28px 0 8px calc(50% - 50vw);background:#24183a;line-height:0}
@@ -462,15 +463,8 @@ a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(-
   <section class="portada">
     <div class="contenedor">
       <div>
-        <span class="ubicacion"><svg aria-hidden="true"><use href="#i-pin"/></svg>San Antonio de Pichincha · Pomasqui</span>
         <h1>Remodelamos, protegemos y mejoramos <span>su hogar</span></h1>
         <p class="bajada">Somos una empresa de remodelación y servicios para el hogar. Remodelación y pintura, muebles de cocina, instalaciones eléctricas y sistemas de seguridad, coordinados por un solo equipo.</p>
-        <div class="acciones">
-          <a class="btn btn--wa js-wa" href="https://wa.me/593963179967?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener">
-            <svg aria-hidden="true"><use href="#i-wa"/></svg>Escríbanos por WhatsApp
-          </a>
-          <a class="btn btn--borde" href="#servicios">Ver servicios</a>
-        </div>
         <ul class="sellos">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Instalador eléctrico certificado</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Atención a casas, ciudadelas y urbanizaciones</li>
