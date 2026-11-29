@@ -1,0 +1,23 @@
+CARPETA DE FOTOS - Landing Greenfield Solutions
+================================================
+
+Guarde aquí sus fotos con EXACTAMENTE estos nombres (minúsculas, sin tildes, .jpg).
+Al abrir index.html, cada foto aparece sola en su lugar. Mientras falte una,
+la página muestra un recuadro marcado con el nombre que le corresponde.
+
+Foto                       Dónde aparece                      Formato sugerido
+-------------------------  ---------------------------------  ----------------
+portada.jpg                Portada (arriba, junto al título)  vertical 4:5, 1200x1500
+remodelacion-pintura.jpg   Servicio: Remodelación y pintura   horizontal, 1200x750
+cocina-interiores.jpg      Servicio: Cocina e interiores      horizontal, 1200x750
+electricidad.jpg           Servicio: Instalaciones eléctricas horizontal, 1200x750
+seguridad.jpg              Servicio: Sistemas de seguridad    horizontal, 1200x750
+trabajo-1.jpg ... trabajo-6.jpg   Galería "Trabajos como..."  cuadrada, 800x800
+zona.jpg                   Sección "Zona" (Mitad del Mundo)   vertical 4:5, 960x1200
+cocina-peter-antes.jpg     Trabajos: Cocina Peter (antes)     horizontal 4:3, 1200x900
+cocina-peter-despues.jpg   Trabajos: Cocina Peter (después)   horizontal 4:3, 1200x900
+
+Consejos para que la página siga rápida:
+- Hoy las fotos son referenciales de Unsplash (ver CREDITOS.txt). Cuando tenga
+  fotos propias de trabajos reales, reemplácelas usando el mismo nombre.
+- Reduzca cada foto a menos de 300 KB (por ejemplo con squoosh.app).
